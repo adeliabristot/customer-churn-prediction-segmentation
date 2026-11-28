@@ -1,0 +1,4 @@
+gym_churn_us.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
